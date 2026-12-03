@@ -1,0 +1,855 @@
+{
+  "fps": 8,
+  "width": 1280,
+  "height": 720,
+  "quality": 65,
+  "colourGrade": "none",
+  "seamBlendFrames": 3,
+  "totalClips": 44,
+  "totalFrames": 2687,
+  "totalSizeBytes": 162168288,
+  "totalSizeMB": 154.66,
+  "framePattern": "frames/frame_{index}.webp",
+  "zeroIndexed": false,
+  "digits": 4,
+  "clips": [
+    {
+      "index": 1,
+      "filename": "01_twilight_at_the_village_edge.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 64,
+      "startFrame": 0,
+      "centerFrame": 31,
+      "endFrame": 62
+    },
+    {
+      "index": 2,
+      "filename": "02_the_gift_of_red_velvet.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 63,
+      "centerFrame": 93,
+      "endFrame": 123
+    },
+    {
+      "index": 3,
+      "filename": "03_cake_and_elderberry_wine.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 124,
+      "centerFrame": 154,
+      "endFrame": 184
+    },
+    {
+      "index": 4,
+      "filename": "04_the_promise_at_the_door.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 185,
+      "centerFrame": 215,
+      "endFrame": 245
+    },
+    {
+      "index": 5,
+      "filename": "05_across_the_stone_threshold.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 246,
+      "centerFrame": 276,
+      "endFrame": 306
+    },
+    {
+      "index": 6,
+      "filename": "06_past_the_last_lantern.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 307,
+      "centerFrame": 337,
+      "endFrame": 367
+    },
+    {
+      "index": 7,
+      "filename": "07_cathedral_of_towering_pines.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 368,
+      "centerFrame": 398,
+      "endFrame": 428
+    },
+    {
+      "index": 8,
+      "filename": "08_blades_of_silver_moonlight.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 429,
+      "centerFrame": 459,
+      "endFrame": 489
+    },
+    {
+      "index": 9,
+      "filename": "09_crimson_boots_on_gnarled_roots.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 490,
+      "centerFrame": 520,
+      "endFrame": 550
+    },
+    {
+      "index": 10,
+      "filename": "10_when_the_night_birds_hush.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 551,
+      "centerFrame": 581,
+      "endFrame": 611
+    },
+    {
+      "index": 11,
+      "filename": "11_a_glance_over_her_shoulder.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 612,
+      "centerFrame": 642,
+      "endFrame": 672
+    },
+    {
+      "index": 12,
+      "filename": "12_a_stirring_in_the_blackthorn.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 673,
+      "centerFrame": 703,
+      "endFrame": 733
+    },
+    {
+      "index": 13,
+      "filename": "13_eyes_in_the_thicket.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 734,
+      "centerFrame": 764,
+      "endFrame": 794
+    },
+    {
+      "index": 14,
+      "filename": "14_out_from_the_pine_shadow.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 795,
+      "centerFrame": 825,
+      "endFrame": 855
+    },
+    {
+      "index": 15,
+      "filename": "15_a_deceptively_courtly_bow.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 856,
+      "centerFrame": 886,
+      "endFrame": 916
+    },
+    {
+      "index": 16,
+      "filename": "16_an_innocent_greeting.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 917,
+      "centerFrame": 947,
+      "endFrame": 977
+    },
+    {
+      "index": 17,
+      "filename": "17_scent_of_cake_and_wine.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 978,
+      "centerFrame": 1008,
+      "endFrame": 1038
+    },
+    {
+      "index": 18,
+      "filename": "18_naming_the_three_great_oaks.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1039,
+      "centerFrame": 1069,
+      "endFrame": 1099
+    },
+    {
+      "index": 19,
+      "filename": "19_walking_beneath_the_moon.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1100,
+      "centerFrame": 1130,
+      "endFrame": 1160
+    },
+    {
+      "index": 20,
+      "filename": "20_the_whisper_of_moonlit_blooms.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1161,
+      "centerFrame": 1191,
+      "endFrame": 1221
+    },
+    {
+      "index": 21,
+      "filename": "21_straying_from_the_track.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1222,
+      "centerFrame": 1252,
+      "endFrame": 1282
+    },
+    {
+      "index": 22,
+      "filename": "22_into_the_shortcut.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1283,
+      "centerFrame": 1313,
+      "endFrame": 1343
+    },
+    {
+      "index": 23,
+      "filename": "23_bolting_up_the_slate_ridge.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1344,
+      "centerFrame": 1374,
+      "endFrame": 1404
+    },
+    {
+      "index": 24,
+      "filename": "24_leaping_across_the_full_moon.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1405,
+      "centerFrame": 1435,
+      "endFrame": 1465
+    },
+    {
+      "index": 25,
+      "filename": "25_cottage_under_three_ancient_oaks.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1466,
+      "centerFrame": 1496,
+      "endFrame": 1526
+    },
+    {
+      "index": 26,
+      "filename": "26_stalking_past_the_garden_wall.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1527,
+      "centerFrame": 1557,
+      "endFrame": 1587
+    },
+    {
+      "index": 27,
+      "filename": "27_a_counterfeit_voice_at_the_door.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1588,
+      "centerFrame": 1618,
+      "endFrame": 1648
+    },
+    {
+      "index": 28,
+      "filename": "28_pressing_the_iron_latch.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1649,
+      "centerFrame": 1679,
+      "endFrame": 1709
+    },
+    {
+      "index": 29,
+      "filename": "29_a_monstrous_shadow_indoors.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1710,
+      "centerFrame": 1740,
+      "endFrame": 1770
+    },
+    {
+      "index": 30,
+      "filename": "30_footsteps_on_the_flagstones.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1771,
+      "centerFrame": 1801,
+      "endFrame": 1831
+    },
+    {
+      "index": 31,
+      "filename": "31_dread_upon_the_threshold.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1832,
+      "centerFrame": 1862,
+      "endFrame": 1892
+    },
+    {
+      "index": 32,
+      "filename": "32_into_the_hushed_parlour.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1893,
+      "centerFrame": 1923,
+      "endFrame": 1953
+    },
+    {
+      "index": 33,
+      "filename": "33_the_guttering_tallow_flame.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 1954,
+      "centerFrame": 1984,
+      "endFrame": 2014
+    },
+    {
+      "index": 34,
+      "filename": "34_beneath_the_frilled_lace_nightcap.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2015,
+      "centerFrame": 2045,
+      "endFrame": 2075
+    },
+    {
+      "index": 35,
+      "filename": "35_oh_grandmother_what_big_ears.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2076,
+      "centerFrame": 2106,
+      "endFrame": 2136
+    },
+    {
+      "index": 36,
+      "filename": "36_blazing_eyes_in_the_gloom.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2137,
+      "centerFrame": 2167,
+      "endFrame": 2197
+    },
+    {
+      "index": 37,
+      "filename": "37_the_better_to_eat_you_up.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2198,
+      "centerFrame": 2228,
+      "endFrame": 2258
+    },
+    {
+      "index": 38,
+      "filename": "38_a_lantern_outside_in_the_mist.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2259,
+      "centerFrame": 2289,
+      "endFrame": 2319
+    },
+    {
+      "index": 39,
+      "filename": "39_light_slicing_through_the_dark.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2320,
+      "centerFrame": 2350,
+      "endFrame": 2380
+    },
+    {
+      "index": 40,
+      "filename": "40_unharmed_into_the_light.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2381,
+      "centerFrame": 2411,
+      "endFrame": 2441
+    },
+    {
+      "index": 41,
+      "filename": "41_rose_and_gold_over_the_oaks.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2442,
+      "centerFrame": 2472,
+      "endFrame": 2502
+    },
+    {
+      "index": 42,
+      "filename": "42_warmth_upon_the_doorstep.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2503,
+      "centerFrame": 2533,
+      "endFrame": 2563
+    },
+    {
+      "index": 43,
+      "filename": "43_cake_and_wine_in_morning_peace.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2564,
+      "centerFrame": 2594,
+      "endFrame": 2624
+    },
+    {
+      "index": 44,
+      "filename": "44_the_solemn_vow_at_sunrise.mp4",
+      "durationSec": 8.0,
+      "sourceResolution": "1280x720",
+      "frameCount": 62,
+      "startFrame": 2625,
+      "centerFrame": 2655,
+      "endFrame": 2686
+    }
+  ],
+  "beatMap": [
+    {
+      "beatIndex": 0,
+      "page": 1,
+      "startRatio": 0.0,
+      "endRatio": 0.023083,
+      "startFrame": 0,
+      "centerFrame": 31,
+      "endFrame": 62
+    },
+    {
+      "beatIndex": 1,
+      "page": 2,
+      "startRatio": 0.023455,
+      "endRatio": 0.045793,
+      "startFrame": 63,
+      "centerFrame": 93,
+      "endFrame": 123
+    },
+    {
+      "beatIndex": 2,
+      "page": 3,
+      "startRatio": 0.046165,
+      "endRatio": 0.068503,
+      "startFrame": 124,
+      "centerFrame": 154,
+      "endFrame": 184
+    },
+    {
+      "beatIndex": 3,
+      "page": 4,
+      "startRatio": 0.068876,
+      "endRatio": 0.091214,
+      "startFrame": 185,
+      "centerFrame": 215,
+      "endFrame": 245
+    },
+    {
+      "beatIndex": 4,
+      "page": 5,
+      "startRatio": 0.091586,
+      "endRatio": 0.113924,
+      "startFrame": 246,
+      "centerFrame": 276,
+      "endFrame": 306
+    },
+    {
+      "beatIndex": 5,
+      "page": 6,
+      "startRatio": 0.114296,
+      "endRatio": 0.136634,
+      "startFrame": 307,
+      "centerFrame": 337,
+      "endFrame": 367
+    },
+    {
+      "beatIndex": 6,
+      "page": 7,
+      "startRatio": 0.137007,
+      "endRatio": 0.159345,
+      "startFrame": 368,
+      "centerFrame": 398,
+      "endFrame": 428
+    },
+    {
+      "beatIndex": 7,
+      "page": 8,
+      "startRatio": 0.159717,
+      "endRatio": 0.182055,
+      "startFrame": 429,
+      "centerFrame": 459,
+      "endFrame": 489
+    },
+    {
+      "beatIndex": 8,
+      "page": 9,
+      "startRatio": 0.182427,
+      "endRatio": 0.204765,
+      "startFrame": 490,
+      "centerFrame": 520,
+      "endFrame": 550
+    },
+    {
+      "beatIndex": 9,
+      "page": 10,
+      "startRatio": 0.205138,
+      "endRatio": 0.227476,
+      "startFrame": 551,
+      "centerFrame": 581,
+      "endFrame": 611
+    },
+    {
+      "beatIndex": 10,
+      "page": 11,
+      "startRatio": 0.227848,
+      "endRatio": 0.250186,
+      "startFrame": 612,
+      "centerFrame": 642,
+      "endFrame": 672
+    },
+    {
+      "beatIndex": 11,
+      "page": 12,
+      "startRatio": 0.250558,
+      "endRatio": 0.272897,
+      "startFrame": 673,
+      "centerFrame": 703,
+      "endFrame": 733
+    },
+    {
+      "beatIndex": 12,
+      "page": 13,
+      "startRatio": 0.273269,
+      "endRatio": 0.295607,
+      "startFrame": 734,
+      "centerFrame": 764,
+      "endFrame": 794
+    },
+    {
+      "beatIndex": 13,
+      "page": 14,
+      "startRatio": 0.295979,
+      "endRatio": 0.318317,
+      "startFrame": 795,
+      "centerFrame": 825,
+      "endFrame": 855
+    },
+    {
+      "beatIndex": 14,
+      "page": 15,
+      "startRatio": 0.31869,
+      "endRatio": 0.341028,
+      "startFrame": 856,
+      "centerFrame": 886,
+      "endFrame": 916
+    },
+    {
+      "beatIndex": 15,
+      "page": 16,
+      "startRatio": 0.3414,
+      "endRatio": 0.363738,
+      "startFrame": 917,
+      "centerFrame": 947,
+      "endFrame": 977
+    },
+    {
+      "beatIndex": 16,
+      "page": 17,
+      "startRatio": 0.36411,
+      "endRatio": 0.386448,
+      "startFrame": 978,
+      "centerFrame": 1008,
+      "endFrame": 1038
+    },
+    {
+      "beatIndex": 17,
+      "page": 18,
+      "startRatio": 0.386821,
+      "endRatio": 0.409159,
+      "startFrame": 1039,
+      "centerFrame": 1069,
+      "endFrame": 1099
+    },
+    {
+      "beatIndex": 18,
+      "page": 19,
+      "startRatio": 0.409531,
+      "endRatio": 0.431869,
+      "startFrame": 1100,
+      "centerFrame": 1130,
+      "endFrame": 1160
+    },
+    {
+      "beatIndex": 19,
+      "page": 20,
+      "startRatio": 0.432241,
+      "endRatio": 0.454579,
+      "startFrame": 1161,
+      "centerFrame": 1191,
+      "endFrame": 1221
+    },
+    {
+      "beatIndex": 20,
+      "page": 21,
+      "startRatio": 0.454952,
+      "endRatio": 0.47729,
+      "startFrame": 1222,
+      "centerFrame": 1252,
+      "endFrame": 1282
+    },
+    {
+      "beatIndex": 21,
+      "page": 22,
+      "startRatio": 0.477662,
+      "endRatio": 0.5,
+      "startFrame": 1283,
+      "centerFrame": 1313,
+      "endFrame": 1343
+    },
+    {
+      "beatIndex": 22,
+      "page": 23,
+      "startRatio": 0.500372,
+      "endRatio": 0.52271,
+      "startFrame": 1344,
+      "centerFrame": 1374,
+      "endFrame": 1404
+    },
+    {
+      "beatIndex": 23,
+      "page": 24,
+      "startRatio": 0.523083,
+      "endRatio": 0.545421,
+      "startFrame": 1405,
+      "centerFrame": 1435,
+      "endFrame": 1465
+    },
+    {
+      "beatIndex": 24,
+      "page": 25,
+      "startRatio": 0.545793,
+      "endRatio": 0.568131,
+      "startFrame": 1466,
+      "centerFrame": 1496,
+      "endFrame": 1526
+    },
+    {
+      "beatIndex": 25,
+      "page": 26,
+      "startRatio": 0.568503,
+      "endRatio": 0.590841,
+      "startFrame": 1527,
+      "centerFrame": 1557,
+      "endFrame": 1587
+    },
+    {
+      "beatIndex": 26,
+      "page": 27,
+      "startRatio": 0.591214,
+      "endRatio": 0.613552,
+      "startFrame": 1588,
+      "centerFrame": 1618,
+      "endFrame": 1648
+    },
+    {
+      "beatIndex": 27,
+      "page": 28,
+      "startRatio": 0.613924,
+      "endRatio": 0.636262,
+      "startFrame": 1649,
+      "centerFrame": 1679,
+      "endFrame": 1709
+    },
+    {
+      "beatIndex": 28,
+      "page": 29,
+      "startRatio": 0.636634,
+      "endRatio": 0.658972,
+      "startFrame": 1710,
+      "centerFrame": 1740,
+      "endFrame": 1770
+    },
+    {
+      "beatIndex": 29,
+      "page": 30,
+      "startRatio": 0.659345,
+      "endRatio": 0.681683,
+      "startFrame": 1771,
+      "centerFrame": 1801,
+      "endFrame": 1831
+    },
+    {
+      "beatIndex": 30,
+      "page": 31,
+      "startRatio": 0.682055,
+      "endRatio": 0.704393,
+      "startFrame": 1832,
+      "centerFrame": 1862,
+      "endFrame": 1892
+    },
+    {
+      "beatIndex": 31,
+      "page": 32,
+      "startRatio": 0.704765,
+      "endRatio": 0.727103,
+      "startFrame": 1893,
+      "centerFrame": 1923,
+      "endFrame": 1953
+    },
+    {
+      "beatIndex": 32,
+      "page": 33,
+      "startRatio": 0.727476,
+      "endRatio": 0.749814,
+      "startFrame": 1954,
+      "centerFrame": 1984,
+      "endFrame": 2014
+    },
+    {
+      "beatIndex": 33,
+      "page": 34,
+      "startRatio": 0.750186,
+      "endRatio": 0.772524,
+      "startFrame": 2015,
+      "centerFrame": 2045,
+      "endFrame": 2075
+    },
+    {
+      "beatIndex": 34,
+      "page": 35,
+      "startRatio": 0.772897,
+      "endRatio": 0.795235,
+      "startFrame": 2076,
+      "centerFrame": 2106,
+      "endFrame": 2136
+    },
+    {
+      "beatIndex": 35,
+      "page": 36,
+      "startRatio": 0.795607,
+      "endRatio": 0.817945,
+      "startFrame": 2137,
+      "centerFrame": 2167,
+      "endFrame": 2197
+    },
+    {
+      "beatIndex": 36,
+      "page": 37,
+      "startRatio": 0.818317,
+      "endRatio": 0.840655,
+      "startFrame": 2198,
+      "centerFrame": 2228,
+      "endFrame": 2258
+    },
+    {
+      "beatIndex": 37,
+      "page": 38,
+      "startRatio": 0.841028,
+      "endRatio": 0.863366,
+      "startFrame": 2259,
+      "centerFrame": 2289,
+      "endFrame": 2319
+    },
+    {
+      "beatIndex": 38,
+      "page": 39,
+      "startRatio": 0.863738,
+      "endRatio": 0.886076,
+      "startFrame": 2320,
+      "centerFrame": 2350,
+      "endFrame": 2380
+    },
+    {
+      "beatIndex": 39,
+      "page": 40,
+      "startRatio": 0.886448,
+      "endRatio": 0.908786,
+      "startFrame": 2381,
+      "centerFrame": 2411,
+      "endFrame": 2441
+    },
+    {
+      "beatIndex": 40,
+      "page": 41,
+      "startRatio": 0.909159,
+      "endRatio": 0.931497,
+      "startFrame": 2442,
+      "centerFrame": 2472,
+      "endFrame": 2502
+    },
+    {
+      "beatIndex": 41,
+      "page": 42,
+      "startRatio": 0.931869,
+      "endRatio": 0.954207,
+      "startFrame": 2503,
+      "centerFrame": 2533,
+      "endFrame": 2563
+    },
+    {
+      "beatIndex": 42,
+      "page": 43,
+      "startRatio": 0.954579,
+      "endRatio": 0.976917,
+      "startFrame": 2564,
+      "centerFrame": 2594,
+      "endFrame": 2624
+    },
+    {
+      "beatIndex": 43,
+      "page": 44,
+      "startRatio": 0.97729,
+      "endRatio": 1.0,
+      "startFrame": 2625,
+      "centerFrame": 2655,
+      "endFrame": 2686
+    }
+  ]
+}

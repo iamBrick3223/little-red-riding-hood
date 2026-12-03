@@ -1,0 +1,803 @@
+:root {
+  --bg-abyss: #050d12;
+  --bg-teal: #0b1f27;
+  --cyan-glow: #7ce8f2;
+  --cyan-soft: rgba(124, 232, 242, 0.22);
+  --crimson: #e63946;
+  --crimson-bright: #ff4d5a;
+  --amber: #f4b860;
+  --rose-dawn: #f2a68d;
+  --text-primary: #f1f6f8;
+  --text-secondary: rgba(232, 242, 246, 0.8);
+  --text-muted: rgba(206, 224, 232, 0.56);
+  --card-bg: rgba(6, 17, 23, 0.68);
+  --card-border: rgba(124, 232, 242, 0.22);
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --beat-count: 44;
+  --track-height: calc(var(--beat-count) * 95vh);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg-abyss);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg-abyss);
+  overflow-x: clip;
+}
+
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: -4rem;
+  z-index: 140;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  background: var(--crimson);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* ==========================================================================
+   Top Scroll Progress Bar (CSS Scroll-Driven Animation + JS fallback)
+   ========================================================================== */
+.scroll-progress {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 3px;
+  z-index: 100;
+  background: linear-gradient(90deg, var(--cyan-glow), var(--crimson-bright), var(--amber));
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+    @keyframes grow-scroll-progress {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    .scroll-progress {
+      animation: grow-scroll-progress auto linear;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+/* ==========================================================================
+   Preloader Overlay & Semantic <progress>
+   ========================================================================== */
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background:
+    radial-gradient(circle at 50% 25%, rgba(124, 232, 242, 0.14), transparent 55%),
+    radial-gradient(circle at 80% 85%, rgba(230, 57, 70, 0.16), transparent 45%),
+    var(--bg-abyss);
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .preloader {
+    transition: opacity 0.55s ease, visibility 0.55s ease;
+  }
+}
+
+.preloader.is-dismissed {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader-card {
+  width: min(480px, 100%);
+  padding: 2.25rem 2rem;
+  border-radius: 1.25rem;
+  background: rgba(9, 22, 29, 0.9);
+  border: 1px solid rgba(124, 232, 242, 0.22);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65);
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 0.45rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cyan-glow);
+  font-weight: 600;
+}
+
+.preloader-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--text-primary);
+}
+
+.preloader-subtitle {
+  margin: 0.65rem 0 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* Native <progress> custom styling per Modern Web Guidance */
+progress {
+  appearance: none;
+  border: 0 solid;
+  overflow: clip;
+  display: block;
+  width: 100%;
+  height: 8px;
+  --progress-bar-radius: 1e5px;
+  --progress-bar-track: rgba(255, 255, 255, 0.1);
+  --progress-bar-fill: linear-gradient(90deg, var(--cyan-glow), var(--crimson-bright));
+  border-radius: var(--progress-bar-radius);
+  background: var(--progress-bar-track);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+progress::-webkit-progress-value {
+  background: var(--progress-bar-fill);
+  border-radius: var(--progress-bar-radius);
+  transition: inline-size 0.2s ease-out;
+}
+
+progress::-moz-progress-bar {
+  background: var(--progress-bar-fill);
+  border-radius: var(--progress-bar-radius);
+  transition: inline-size 0.2s ease-out;
+}
+
+.preloader-meta {
+  margin-top: 0.85rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+#preload-status {
+  margin: 0;
+  text-align: left;
+}
+
+.mono-stat {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
+  color: var(--cyan-glow);
+}
+
+.preloader-actions {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   Minimal Floating HUD Header & Buttons
+   ========================================================================== */
+.hud-header {
+  position: fixed;
+  inset-block-start: 0.85rem;
+  inset-inline: clamp(0.85rem, 2.5vw, 1.8rem);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  pointer-events: none;
+}
+
+.hud-brand,
+.hud-controls {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(6, 17, 23, 0.68);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(124, 232, 242, 0.16);
+}
+
+.crimson-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--crimson-bright);
+  box-shadow: 0 0 10px var(--crimson-bright);
+}
+
+.hud-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.hud-divider {
+  color: var(--text-muted);
+}
+
+.hud-act {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.hud-frame-stat {
+  padding-inline: 0.3rem;
+}
+
+.btn-hud,
+.btn-ghost,
+.btn-primary {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 999px;
+  border: 1px solid rgba(124, 232, 242, 0.28);
+  background: rgba(12, 30, 39, 0.78);
+  color: var(--text-primary);
+  padding: 0.34rem 0.8rem;
+  font-size: 0.76rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-hud:hover,
+.btn-ghost:hover {
+  background: rgba(124, 232, 242, 0.16);
+  border-color: var(--cyan-glow);
+}
+
+.btn-primary {
+  padding: 0.7rem 1.5rem;
+  font-size: 0.9rem;
+  background: var(--crimson);
+  border-color: var(--crimson-bright);
+}
+
+.btn-primary:hover {
+  background: var(--crimson-bright);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--cyan-glow);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Compact 4-Act / 44-Shot Side Scrubber Rail
+   ========================================================================== */
+.beat-rail {
+  position: fixed;
+  inset-inline-end: clamp(0.5rem, 1.4vw, 1.15rem);
+  inset-block-start: 50%;
+  transform: translateY(-50%);
+  z-index: 55;
+}
+
+.beat-rail-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.55rem 0.32rem;
+  border-radius: 999px;
+  background: rgba(5, 13, 18, 0.54);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(124, 232, 242, 0.12);
+}
+
+.act-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.act-group + .act-group {
+  padding-top: 0.4rem;
+  border-top: 1px solid rgba(124, 232, 242, 0.16);
+}
+
+.beat-rail-btn {
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.beat-rail-dot {
+  width: 10px;
+  height: 2px;
+  border-radius: 99px;
+  background: rgba(206, 224, 232, 0.32);
+  transition: transform 0.18s ease, background-color 0.18s ease, width 0.18s ease;
+}
+
+.beat-rail-btn[aria-current="step"] .beat-rail-dot {
+  width: 14px;
+  height: 3px;
+  background: var(--crimson-bright);
+  box-shadow: 0 0 8px rgba(255, 77, 90, 0.9);
+}
+
+.beat-rail-btn:hover .beat-rail-dot {
+  background: var(--cyan-glow);
+  transform: scaleX(1.25);
+}
+
+/* ==========================================================================
+   Light-Dismiss 44-Shot Storyboard Modal (<dialog closedby="any">)
+   ========================================================================== */
+.shots-dialog {
+  width: min(920px, calc(100vw - 2rem));
+  max-height: min(82vh, 760px);
+  margin: auto;
+  padding: 0;
+  border-radius: 1.15rem;
+  border: 1px solid rgba(124, 232, 242, 0.26);
+  background: rgba(7, 18, 24, 0.96);
+  color: var(--text-primary);
+  box-shadow: 0 32px 90px rgba(0, 0, 0, 0.78);
+}
+
+.shots-dialog::backdrop {
+  background: rgba(2, 7, 10, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.shots-dialog-inner {
+  display: flex;
+  flex-direction: column;
+  max-height: min(82vh, 760px);
+}
+
+.shots-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(124, 232, 242, 0.14);
+}
+
+.shots-dialog-header h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 600;
+}
+
+.shots-grid {
+  padding: 1.25rem 1.5rem;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.75rem;
+}
+
+.shot-index-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  padding: 0.8rem 0.95rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(124, 232, 242, 0.14);
+  background: rgba(11, 28, 36, 0.65);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.shot-index-card:hover {
+  border-color: var(--cyan-glow);
+  background: rgba(16, 42, 54, 0.85);
+}
+
+.shot-index-card.is-active {
+  border-color: var(--crimson-bright);
+  background: rgba(40, 14, 22, 0.72);
+}
+
+.shot-index-meta {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan-glow);
+}
+
+.shot-index-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.shot-index-chapter {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Sticky Full-Bleed Canvas Stage & Scroll Track
+   ========================================================================== */
+.scroll-track {
+  position: relative;
+  height: var(--track-height);
+}
+
+.canvas-stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--bg-abyss);
+}
+
+#story-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #050d12;
+}
+
+.stage-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 45%, transparent 48%, rgba(4, 10, 14, 0.56) 100%),
+    linear-gradient(to top, rgba(4, 10, 14, 0.74) 0%, transparent 30%, transparent 80%, rgba(4, 10, 14, 0.42) 100%);
+}
+
+/* Subtle Act Transition Banner */
+.act-curtain {
+  position: absolute;
+  inset-block-start: 4.5rem;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  z-index: 36;
+  pointer-events: none;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .act-curtain {
+    transition: opacity 0.55s ease, transform 0.55s ease;
+  }
+}
+
+.act-curtain.is-visible {
+  opacity: 1;
+}
+
+.act-curtain-label {
+  display: inline-block;
+  padding: 0.38rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(5, 14, 20, 0.72);
+  border: 1px solid rgba(124, 232, 242, 0.28);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  color: var(--cyan-glow);
+}
+
+.standby-banner {
+  position: absolute;
+  inset-inline-start: 50%;
+  inset-block-start: 16%;
+  transform: translateX(-50%);
+  z-index: 35;
+  width: min(560px, calc(100% - 2rem));
+  padding: 1.25rem 1.5rem;
+  border-radius: 1rem;
+  background: rgba(7, 20, 27, 0.86);
+  border: 1px solid rgba(124, 232, 242, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  text-align: left;
+}
+
+.standby-banner h2 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+}
+
+.standby-banner p {
+  margin: 0 0 0.75rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.standby-banner pre {
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.5rem;
+  background: rgba(0, 0, 0, 0.45);
+  color: var(--cyan-glow);
+  font-size: 0.8rem;
+  overflow-x: auto;
+}
+
+/* ==========================================================================
+   Floating 44-Beat Cinema Captions
+   ========================================================================== */
+.captions-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  display: flex;
+  align-items: flex-end;
+  padding: clamp(1.15rem, 3.5vw, 3rem);
+  padding-inline-end: clamp(2.8rem, 5vw, 4.5rem);
+}
+
+.caption-card {
+  pointer-events: auto;
+  width: min(560px, 100%);
+  padding: clamp(1.15rem, 2.2vw, 1.65rem) clamp(1.25rem, 2.5vw, 1.95rem);
+  border-radius: 1rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+  opacity: 1;
+  backface-visibility: hidden;
+  transition: border-color 0.35s ease, background-color 0.35s ease;
+}
+
+.caption-card.align-left {
+  margin-inline-end: auto;
+}
+
+.caption-card.align-right {
+  margin-inline-start: auto;
+}
+
+.caption-card.align-center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.caption-card.align-center .caption-header {
+  justify-content: center;
+}
+
+.caption-card.mood-twilight,
+.caption-card.mood-midnight,
+.caption-card.mood-moonlit {
+  border-color: rgba(124, 232, 242, 0.28);
+}
+
+.caption-card.mood-warm,
+.caption-card.mood-hearth {
+  border-color: rgba(244, 184, 96, 0.38);
+}
+
+.caption-card.mood-shadow,
+.caption-card.mood-climax {
+  border-color: rgba(255, 77, 90, 0.46);
+  background: rgba(16, 8, 12, 0.76);
+}
+
+.caption-card.mood-dawn {
+  border-color: rgba(242, 166, 141, 0.48);
+  background: rgba(18, 14, 14, 0.72);
+}
+
+.caption-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+}
+
+.caption-roman {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--crimson-bright);
+}
+
+.caption-act {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cyan-glow);
+}
+
+.caption-spec {
+  margin-inline-start: auto;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(124, 232, 242, 0.1);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.caption-card.align-center .caption-spec {
+  margin-inline-start: 0;
+}
+
+.caption-title {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.6vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.08;
+  color: var(--text-primary);
+}
+
+.caption-body p {
+  margin: 0 0 0.55rem;
+  font-size: clamp(0.9rem, 1.28vw, 1rem);
+  line-height: 1.56;
+  color: var(--text-secondary);
+}
+
+.caption-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Cinema mode hides floating HUD & captions cleanly */
+body.cinema-mode .captions-layer,
+body.cinema-mode .beat-rail,
+body.cinema-mode .act-curtain {
+  opacity: 0;
+  pointer-events: none;
+}
+
+body.cinema-mode .hud-brand {
+  opacity: 0.28;
+}
+
+.scroll-cue {
+  position: absolute;
+  inset-inline-start: 50%;
+  inset-block-end: 1.15rem;
+  transform: translateX(-50%);
+  z-index: 38;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.scroll-cue.is-hidden {
+  opacity: 0;
+}
+
+.scroll-cue-line {
+  width: 1px;
+  height: 20px;
+  background: linear-gradient(to bottom, var(--cyan-glow), transparent);
+}
+
+.beat-triggers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.beat-trigger {
+  position: absolute;
+  inset-inline: 0;
+}
+
+/* ==========================================================================
+   Epilogue Footer
+   ========================================================================== */
+.story-footer {
+  position: relative;
+  z-index: 45;
+  padding: clamp(4rem, 10vh, 7rem) 1.5rem;
+  text-align: center;
+  background: linear-gradient(to bottom, #050d12, #0d161b);
+  border-top: 1px solid rgba(124, 232, 242, 0.14);
+}
+
+.footer-inner {
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.footer-inner h2 {
+  margin: 0.25rem 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+}
+
+.footer-meta {
+  margin: 0 0 1.75rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 760px) {
+  .hud-act,
+  .hud-divider,
+  .hud-frame-stat,
+  .caption-spec {
+    display: none;
+  }
+
+  .beat-rail {
+    display: none;
+  }
+
+  .captions-layer {
+    padding: 0.9rem;
+    padding-block-end: 1.25rem;
+  }
+}

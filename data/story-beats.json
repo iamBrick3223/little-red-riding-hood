@@ -1,0 +1,706 @@
+[
+  {
+    "page": 1,
+    "shot": 1,
+    "roman": "I",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter I · The Crimson Hood",
+    "title": "Twilight at the Village Edge",
+    "shotSize": "ELS -> MS",
+    "lens": "35mm",
+    "align": "left",
+    "mood": "twilight",
+    "paragraphs": [
+      "Where crooked timber eaves met the edge of the great northern pines, evening settled in pools of deep cyan and slate.",
+      "Pale woodsmoke climbed toward a luminous icy moon while a single cottage doorway beckoned with warm amber hearthlight."
+    ]
+  },
+  {
+    "page": 2,
+    "shot": 2,
+    "roman": "II",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter I · The Crimson Hood",
+    "title": "The Gift of Red Velvet",
+    "shotSize": "MS -> Insert",
+    "lens": "50mm",
+    "align": "right",
+    "mood": "warm",
+    "paragraphs": [
+      "Everyone in the valley knew the child by the hooded cloak of vivid coral-crimson wool her grandmother had stitched.",
+      "Once the clasp was fastened beneath her chin, her mother turned to the oak table to pack provisions for the woods."
+    ]
+  },
+  {
+    "page": 3,
+    "shot": 3,
+    "roman": "III",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter II · A Mother's Warning",
+    "title": "Cake and Elderberry Wine",
+    "shotSize": "Insert -> MS",
+    "lens": "50mm",
+    "align": "left",
+    "mood": "warm",
+    "paragraphs": [
+      "Inside the woven wicker basket lay golden honey-plum cake and elderberry wine to restore Grandmother's strength.",
+      "Lifting the warm basket into Red's hands at the open door, her mother knelt to look her in the eye."
+    ]
+  },
+  {
+    "page": 4,
+    "shot": 4,
+    "roman": "IV",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter II · A Mother's Warning",
+    "title": "The Promise at the Door",
+    "shotSize": "MS -> MLS",
+    "lens": "35mm",
+    "align": "right",
+    "mood": "twilight",
+    "paragraphs": [
+      "'Keep to the beaten track,' her mother murmured softly. 'Walk straight to Grandmother's door and let your eyes stay ahead.'",
+      "Red gave one earnest nod, drew up her crimson hood, and stepped across the threshold into the cool evening mist."
+    ]
+  },
+  {
+    "page": 5,
+    "shot": 5,
+    "roman": "V",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter II · A Mother's Warning",
+    "title": "Across the Stone Threshold",
+    "shotSize": "MLS -> LS",
+    "lens": "35mm",
+    "align": "center",
+    "mood": "twilight",
+    "paragraphs": [
+      "Behind her lay the hearthfire of home; ahead lay a hushed world washed in backlit cyan mist and silver moonlight.",
+      "Her long crimson cloak trailed like a bright ribbon as she followed the lane toward its final lantern."
+    ]
+  },
+  {
+    "page": 6,
+    "shot": 6,
+    "roman": "VI",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter III · The Edge of the Woods",
+    "title": "Past the Last Lantern",
+    "shotSize": "LS -> ELS",
+    "lens": "28mm",
+    "align": "left",
+    "mood": "midnight",
+    "paragraphs": [
+      "Once her cloak passed beyond that last small pool of amber light, the village vanished into fog behind her.",
+      "Colossal pine trunks rose overhead like the pillars of a sunken cathedral, swallowing the lane in shadow."
+    ]
+  },
+  {
+    "page": 7,
+    "shot": 7,
+    "roman": "VII",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter III · The Edge of the Woods",
+    "title": "Cathedral of Towering Pines",
+    "shotSize": "ELS -> LS",
+    "lens": "35mm",
+    "align": "right",
+    "mood": "midnight",
+    "paragraphs": [
+      "Beneath those ancient charcoal-teal boughs, diagonal shafts of icy moonlight slanted across the mossy floor.",
+      "Tiny yet fearless, Red kept a brisk pace along the winding woodland track with her basket held close."
+    ]
+  },
+  {
+    "page": 8,
+    "shot": 8,
+    "roman": "VIII",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter IV · Beneath the Silver Canopy",
+    "title": "Blades of Silver Moonlight",
+    "shotSize": "LS -> ECU",
+    "lens": "50mm",
+    "align": "left",
+    "mood": "midnight",
+    "paragraphs": [
+      "Silver mist curled softly over emerald-teal moss and gnarled pine roots beside the narrow path.",
+      "Amidst that vast expanse of cool cyan and shadow, her crimson cloak burned like a solitary drifting ember."
+    ]
+  },
+  {
+    "page": 9,
+    "shot": 9,
+    "roman": "IX",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter IV · Beneath the Silver Canopy",
+    "title": "Crimson Boots on Gnarled Roots",
+    "shotSize": "ECU -> MS",
+    "lens": "50mm",
+    "align": "right",
+    "mood": "midnight",
+    "paragraphs": [
+      "Step after careful step, her small crimson boots stayed true to the packed earth just as her mother had asked.",
+      "Then, half a mile deep in the woods, the night wind dropped and the forest fell abruptly hushed."
+    ]
+  },
+  {
+    "page": 10,
+    "shot": 10,
+    "roman": "X",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter V · The Forest Falls Silent",
+    "title": "When the Night Birds Hush",
+    "shotSize": "MS -> MCU",
+    "lens": "85mm",
+    "align": "left",
+    "mood": "midnight",
+    "paragraphs": [
+      "Even the owls among the high boughs ceased their calls as pale fog coiled round her ankles.",
+      "Feeling a sudden chill along the misted trail, Red paused and turned to glance back over her shoulder."
+    ]
+  },
+  {
+    "page": 11,
+    "shot": 11,
+    "roman": "XI",
+    "act": "Act I · The Crimson Cloak",
+    "chapter": "Chapter V · The Forest Falls Silent",
+    "title": "A Glance Over Her Shoulder",
+    "shotSize": "MCU -> MS",
+    "lens": "85mm",
+    "align": "center",
+    "mood": "shadow",
+    "paragraphs": [
+      "Behind her the moonlit path lay empty, yet something ahead had begun to pace her through the undergrowth.",
+      "Beyond a tangle of wet blackthorn and briar, a sleek dark-teal shape glided forward in complete silence."
+    ]
+  },
+  {
+    "page": 12,
+    "shot": 12,
+    "roman": "XII",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter VI · Eyes in the Brambles",
+    "title": "A Stirring in the Blackthorn",
+    "shotSize": "MS -> ECU",
+    "lens": "85mm",
+    "align": "left",
+    "mood": "shadow",
+    "paragraphs": [
+      "Silver dewdrops trembled along the sharp thorns without a single dry twig snapping underfoot.",
+      "Deep inside the hollow shadow of the thicket, two pale pinpoint eyes ignited and fixed upon her cloak."
+    ]
+  },
+  {
+    "page": 13,
+    "shot": 13,
+    "roman": "XIII",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter VI · Eyes in the Brambles",
+    "title": "Eyes in the Thicket",
+    "shotSize": "ECU -> LS",
+    "lens": "35mm",
+    "align": "right",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Out from behind an ancient pine stepped the Great Wolf, sleek and gaunt as a shadow carved from slate.",
+      "He planted his paws silently upon the moonlit moss directly ahead of Little Red Riding Hood."
+    ]
+  },
+  {
+    "page": 14,
+    "shot": 14,
+    "roman": "XIV",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter VII · The Great Wolf Steps Out",
+    "title": "Out from the Pine Shadow",
+    "shotSize": "LS -> MLS",
+    "lens": "50mm",
+    "align": "left",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Hiding his hunger behind courtly grace, the Wolf swept one foreleg back and bowed low across the path.",
+      "'Good evening to you, Little Red Riding Hood,' he murmured in a voice as soft as rustling reeds."
+    ]
+  },
+  {
+    "page": 15,
+    "shot": 15,
+    "roman": "XV",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter VII · The Great Wolf Steps Out",
+    "title": "A Deceptively Courtly Bow",
+    "shotSize": "MLS -> MCU",
+    "lens": "85mm",
+    "align": "right",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Knowing nothing yet of wicked beasts or deceitful tongues, the child felt not a trace of fear.",
+      "Dipping a polite curtsy on the mossy trail, she wished the tall woodland stranger a kindly good evening."
+    ]
+  },
+  {
+    "page": 16,
+    "shot": 16,
+    "roman": "XVI",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter VII · The Great Wolf Steps Out",
+    "title": "An Innocent Greeting",
+    "shotSize": "MCU -> CU",
+    "lens": "85mm",
+    "align": "left",
+    "mood": "shadow",
+    "paragraphs": [
+      "'Whither away so late, little maid,' asked the Wolf softly, 'and what do you carry beneath that neat white linen?'",
+      "One pointed ear twitched forward as he caught the warm, sweet scent of honey-plum cake."
+    ]
+  },
+  {
+    "page": 17,
+    "shot": 17,
+    "roman": "XVII",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter VIII · The Sly Question",
+    "title": "Scent of Cake and Wine",
+    "shotSize": "CU -> MS",
+    "lens": "50mm",
+    "align": "right",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Eager to answer politely, Red spoke of her frail grandmother and the cake and wine inside her basket.",
+      "Raising her hand, she pointed down the misty track: 'Just a quarter league further, beneath the three great oaks.'"
+    ]
+  },
+  {
+    "page": 18,
+    "shot": 18,
+    "roman": "XVIII",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter VIII · The Sly Question",
+    "title": "Naming the Three Great Oaks",
+    "shotSize": "MS -> LS",
+    "lens": "35mm",
+    "align": "left",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Side by side they walked beneath the vast icy halo of the full moon while the Wolf laid his quiet trap.",
+      "Both this tender child and the old woman in the hollow, he thought, would make a splendid double feast."
+    ]
+  },
+  {
+    "page": 19,
+    "shot": 19,
+    "roman": "XIX",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter IX · The Temptation of Wildflowers",
+    "title": "Walking Beneath the Moon",
+    "shotSize": "LS -> MS",
+    "lens": "50mm",
+    "align": "center",
+    "mood": "moonlit",
+    "paragraphs": [
+      "At a bright break in the pines, the Wolf slowed and swept his long snout toward a shimmering glade.",
+      "'See the pale moonflowers and bright poppies opening around you,' he purred. 'Why walk so solemnly onward?'"
+    ]
+  },
+  {
+    "page": 20,
+    "shot": 20,
+    "roman": "XX",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter IX · The Temptation of Wildflowers",
+    "title": "The Whisper of Moonlit Blooms",
+    "shotSize": "MS -> MLS",
+    "lens": "35mm",
+    "align": "right",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Red looked past the trunks and saw silver light dancing over hundreds of pale blossoms and coral poppies.",
+      "'A fresh posy would cheer Grandmother so!' she thought, stepping off the beaten track onto the soft moss."
+    ]
+  },
+  {
+    "page": 21,
+    "shot": 21,
+    "roman": "XXI",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter X · Off the Beaten Path",
+    "title": "Straying from the Track",
+    "shotSize": "MLS -> MCU",
+    "lens": "85mm",
+    "align": "left",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Kneeling among the glowing stems, she plucked one bright poppy, only to spot a fairer bloom deeper in the trees.",
+      "Unseen behind her in the cyan mist, the gaunt dark shadow of the Wolf turned and slipped silently away."
+    ]
+  },
+  {
+    "page": 22,
+    "shot": 22,
+    "roman": "XXII",
+    "act": "Act II · The Great Wolf",
+    "chapter": "Chapter X · Off the Beaten Path",
+    "title": "Into the Shortcut",
+    "shotSize": "MCU -> LS",
+    "lens": "35mm",
+    "align": "right",
+    "mood": "shadow",
+    "paragraphs": [
+      "While Little Red Riding Hood wandered deeper from blossom to blossom, the Wolf bolted up the steep slate ridge.",
+      "He knew the shortest road to the hollow, and fierce hunger lent speed to his long dark stride."
+    ]
+  },
+  {
+    "page": 23,
+    "shot": 23,
+    "roman": "XXIII",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XI · Shadow on the Ridge",
+    "title": "Bolting Up the Slate Ridge",
+    "shotSize": "LS -> ELS",
+    "lens": "50mm",
+    "align": "left",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Over wet slate and twisted pine root the Great Wolf bounded, silent as wind-driven smoke.",
+      "Along the high craggy crest, his sleek silhouette leaped clean across the face of the glowing cyan moon."
+    ]
+  },
+  {
+    "page": 24,
+    "shot": 24,
+    "roman": "XXIV",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XI · Shadow on the Ridge",
+    "title": "Leaping Across the Full Moon",
+    "shotSize": "ELS -> MS",
+    "lens": "50mm",
+    "align": "center",
+    "mood": "midnight",
+    "paragraphs": [
+      "Far back in the quiet glade, Red gathered so many flowers that her hands could hold not a stem more.",
+      "Glancing up at the deepening midnight canopy, she remembered Grandmother at last and caught up her basket."
+    ]
+  },
+  {
+    "page": 25,
+    "shot": 25,
+    "roman": "XXV",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XII · Beneath the Three Great Oaks",
+    "title": "Cottage Under Three Ancient Oaks",
+    "shotSize": "MS -> ELS",
+    "lens": "28mm",
+    "align": "right",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Deep in the hollow ahead stood Grandmother's crooked timber cottage beneath three giant gnarled oak trees.",
+      "Through thick hazel hedges and curling cyan fog, one small leaded casement shone with warm amber light."
+    ]
+  },
+  {
+    "page": 26,
+    "shot": 26,
+    "roman": "XXVI",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XII · Beneath the Three Great Oaks",
+    "title": "Stalking Past the Garden Wall",
+    "shotSize": "ELS -> MLS",
+    "lens": "50mm",
+    "align": "left",
+    "mood": "shadow",
+    "paragraphs": [
+      "Long before Red neared the clearing, the Great Wolf had already slipped through the dark garden gate.",
+      "Warm amber light from the casement brushed his dark-teal ruff as he prowled onto the crooked stone porch."
+    ]
+  },
+  {
+    "page": 27,
+    "shot": 27,
+    "roman": "XXVII",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XIII · The Knock at the Latch",
+    "title": "A Counterfeit Voice at the Door",
+    "shotSize": "MLS -> MCU",
+    "lens": "85mm",
+    "align": "right",
+    "mood": "hearth",
+    "paragraphs": [
+      "Rising lightly on his hind legs, the Wolf tapped twice at the oak planks and softened his voice to a piped whisper.",
+      "'It is Little Red Riding Hood, Grandmother, bringing cake and elderberry wine. Please open the door!'"
+    ]
+  },
+  {
+    "page": 28,
+    "shot": 28,
+    "roman": "XXVIII",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XIII · The Knock at the Latch",
+    "title": "Pressing the Iron Latch",
+    "shotSize": "MCU -> ECU",
+    "lens": "85mm",
+    "align": "left",
+    "mood": "hearth",
+    "paragraphs": [
+      "'Press the latch, dear child,' called Grandmother weakly from within; 'I have not the strength to rise.'",
+      "Cold wrought iron clicked beneath a dark paw, and a bright wedge of candlelight spilled into the mist."
+    ]
+  },
+  {
+    "page": 29,
+    "shot": 29,
+    "roman": "XXIX",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XIII · The Knock at the Latch",
+    "title": "A Monstrous Shadow Indoors",
+    "shotSize": "ECU -> LS",
+    "lens": "24mm",
+    "align": "right",
+    "mood": "climax",
+    "paragraphs": [
+      "Inside the hushed parlour, the Wolf strode straight to the bed without uttering a single word.",
+      "His vast shadow swallowed the wall as he devoured Grandmother, pulled on her lace nightcap, and drew the curtains."
+    ]
+  },
+  {
+    "page": 30,
+    "shot": 30,
+    "roman": "XXX",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XIV · The Door Standing Ajar",
+    "title": "Footsteps on the Flagstones",
+    "shotSize": "LS -> LS",
+    "lens": "35mm",
+    "align": "left",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Soon afterward, Little Red Riding Hood rounded the hazel hedge carrying her basket and poppy bouquet.",
+      "Her steps slowed on the misty flagstones when she saw the heavy cottage door standing strangely ajar."
+    ]
+  },
+  {
+    "page": 31,
+    "shot": 31,
+    "roman": "XXXI",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XIV · The Door Standing Ajar",
+    "title": "Dread Upon the Threshold",
+    "shotSize": "LS -> MCU",
+    "lens": "50mm",
+    "align": "right",
+    "mood": "hearth",
+    "paragraphs": [
+      "Always before, her heart had lifted at Grandmother's doorstep; tonight an inexplicable dread chilled the air.",
+      "Warm candlelight striped her pale cheek through the gap, yet only deep silence answered her soft greeting."
+    ]
+  },
+  {
+    "page": 32,
+    "shot": 32,
+    "roman": "XXXII",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XV · The Drawn Curtains",
+    "title": "Into the Hushed Parlour",
+    "shotSize": "MCU -> MLS",
+    "lens": "35mm",
+    "align": "center",
+    "mood": "hearth",
+    "paragraphs": [
+      "Pushing the heavy oak door wide, Red stepped into the dim parlour and set her basket beside the lone candle.",
+      "Across the room stood the tall four-poster bed with dark curtains drawn close around the figure in the pillows."
+    ]
+  },
+  {
+    "page": 33,
+    "shot": 33,
+    "roman": "XXXIII",
+    "act": "Act III · The Cottage",
+    "chapter": "Chapter XV · The Drawn Curtains",
+    "title": "The Guttering Tallow Flame",
+    "shotSize": "MLS -> ECU",
+    "lens": "85mm",
+    "align": "left",
+    "mood": "hearth",
+    "paragraphs": [
+      "On the bedside chest, a single tallow candle bowed and flickered as if holding its breath.",
+      "Red stepped quietly toward the parted curtains where Grandmother lay shrouded up to the chin."
+    ]
+  },
+  {
+    "page": 34,
+    "shot": 34,
+    "roman": "XXXIV",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XVI · The Strange Grandmother",
+    "title": "Beneath the Frilled Lace Nightcap",
+    "shotSize": "ECU -> MS",
+    "lens": "50mm",
+    "align": "right",
+    "mood": "hearth",
+    "paragraphs": [
+      "Grandmother had pulled her frilled white cap low over her face, and oh, how terribly strange she looked tonight!",
+      "Two stiff, pointed dark-teal ears pressed right up beneath the white linen lace."
+    ]
+  },
+  {
+    "page": 35,
+    "shot": 35,
+    "roman": "XXXV",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XVII · 'What Big Teeth You Have'",
+    "title": "'Oh, Grandmother, What Big Ears!'",
+    "shotSize": "MS -> MCU",
+    "lens": "85mm",
+    "align": "left",
+    "mood": "hearth",
+    "paragraphs": [
+      "'Oh, Grandmother, what big ears you have!' whispered Red, clutching her poppies against her crimson cloak.",
+      "'All the better to hear you with, my child,' rasped a low voice from the shadowed bolsters."
+    ]
+  },
+  {
+    "page": 36,
+    "shot": 36,
+    "roman": "XXXVI",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XVII · 'What Big Teeth You Have'",
+    "title": "Blazing Eyes in the Gloom",
+    "shotSize": "MCU -> ECU",
+    "lens": "85mm",
+    "align": "right",
+    "mood": "climax",
+    "paragraphs": [
+      "'But Grandmother, what great glowing eyes you have, and what big dark hands upon the quilt!'",
+      "'All the better to see you and hold you fast!' growled the Wolf, fixing his pinpoint gaze upon her."
+    ]
+  },
+  {
+    "page": 37,
+    "shot": 37,
+    "roman": "XXXVII",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XVII · 'What Big Teeth You Have'",
+    "title": "'The Better to Eat You Up!'",
+    "shotSize": "ECU -> LS",
+    "lens": "24mm",
+    "align": "center",
+    "mood": "climax",
+    "paragraphs": [
+      "'Oh, Grandmother, what terrible big teeth you have!' cried Red as her wildflowers scattered to the floor.",
+      "'The better to eat you up!' roared the Great Wolf, springing up from the pillows in a monstrous fanged shadow!"
+    ]
+  },
+  {
+    "page": 38,
+    "shot": 38,
+    "roman": "XXXVIII",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XVIII · The Huntsman Arrives",
+    "title": "A Lantern Outside in the Mist",
+    "shotSize": "LS -> MLS",
+    "lens": "35mm",
+    "align": "left",
+    "mood": "moonlit",
+    "paragraphs": [
+      "Having satisfied his hunger, the wicked Wolf lay back down and snored until the leaded casement rattled.",
+      "Outside in the cyan mist, a passing woodland Huntsman halted sharply, lifting his bright brass lantern."
+    ]
+  },
+  {
+    "page": 39,
+    "shot": 39,
+    "roman": "XXXIX",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XVIII · The Huntsman Arrives",
+    "title": "Light Slicing Through the Dark",
+    "shotSize": "MLS -> LS",
+    "lens": "24mm",
+    "align": "right",
+    "mood": "climax",
+    "paragraphs": [
+      "'Do I find you here, you old sinner!' cried the Huntsman, flinging wide the cottage door.",
+      "Warm golden lantern rays sliced across the dark beams as his swift blade set the captives free."
+    ]
+  },
+  {
+    "page": 40,
+    "shot": 40,
+    "roman": "XL",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XVIII · The Huntsman Arrives",
+    "title": "Unharmed into the Light",
+    "shotSize": "LS -> MS",
+    "lens": "50mm",
+    "align": "left",
+    "mood": "hearth",
+    "paragraphs": [
+      "Out sprang Little Red Riding Hood into the golden light, crying 'Ah, how dark it was inside the Wolf!'",
+      "Beside her stepped Grandmother safe and whole, gathering the child tightly into her warm shawl."
+    ]
+  },
+  {
+    "page": 41,
+    "shot": 41,
+    "roman": "XLI",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XIX · Safe at First Light",
+    "title": "Rose and Gold Over the Oaks",
+    "shotSize": "MS -> ELS",
+    "lens": "35mm",
+    "align": "right",
+    "mood": "dawn",
+    "paragraphs": [
+      "Outside, the long night dissolved at last as rose and amber sunbeams pierced the cyan woodland mist.",
+      "Beneath the three ancient oaks, every mossy eave and dewdrop began to shimmer with morning light."
+    ]
+  },
+  {
+    "page": 42,
+    "shot": 42,
+    "roman": "XLII",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XIX · Safe at First Light",
+    "title": "Warmth Upon the Doorstep",
+    "shotSize": "ELS -> MCU",
+    "lens": "85mm",
+    "align": "left",
+    "mood": "dawn",
+    "paragraphs": [
+      "Sitting together on the sunlit stone step, Grandmother smoothed back Red's crumpled crimson velvet hood.",
+      "Breathing in the sweet morning pine air, Red leaned her cheek peacefully against Grandmother's shoulder."
+    ]
+  },
+  {
+    "page": 43,
+    "shot": 43,
+    "roman": "XLIII",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XX · The Path Home at Dawn",
+    "title": "Cake and Wine in Morning Peace",
+    "shotSize": "MCU -> ELS",
+    "lens": "50mm",
+    "align": "right",
+    "mood": "dawn",
+    "paragraphs": [
+      "Gathered around the weathered wooden table in dappled dawn light, the three shared honey-plum cake and wine.",
+      "Joy returned to Grandmother's cheeks while peaceful songbirds sang high among the sunlit oaks."
+    ]
+  },
+  {
+    "page": 44,
+    "shot": 44,
+    "roman": "XLIV",
+    "act": "Act IV · Teeth and Dawn",
+    "chapter": "Chapter XX · The Path Home at Dawn",
+    "title": "The Solemn Vow at Sunrise",
+    "shotSize": "ELS -> Skyward",
+    "lens": "35mm",
+    "align": "center",
+    "mood": "dawn",
+    "paragraphs": [
+      "Watching the bright woodland path beyond the clearing, Little Red Riding Hood made a quiet promise in her heart:",
+      "For all her days to come, she would walk straight along the sunlit path whenever her mother bade her stay."
+    ]
+  }
+]

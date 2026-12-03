@@ -1,0 +1,6 @@
+# Exclude large source MP4 renders and local OS/Python caches
+videos/
+frames/_staging/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Red Riding Hood · 44-Shot Frame-Scrubbing Cinema</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#story-captions">Skip to story text</a>
+
+  <!-- Decorative top scroll progress ribbon -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Preloading overlay -->
+  <section id="preloader" class="preloader" aria-labelledby="preload-label">
+    <div class="preloader-card">
+      <p class="eyebrow">Method 2 · 44-Shot Director's Cut</p>
+      <h1 id="preload-label" class="preloader-title">Little Red Riding Hood</h1>
+      <p class="preloader-subtitle">Preparing 2D hand-painted gouache frames for 60fps scroll cinema</p>
+      <progress id="preload-progress" value="0" max="100" aria-labelledby="preload-label"></progress>
+      <div class="preloader-meta">
+        <p id="preload-status" role="status" aria-live="polite">Checking frame manifest…</p>
+        <span id="preload-percent" class="mono-stat" aria-hidden="true">0%</span>
+      </div>
+      <div class="preloader-actions">
+        <button type="button" id="enter-early-btn" class="btn-ghost" hidden>Enter cinema</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal cinema top bar -->
+  <header class="hud-header" id="hud-header">
+    <div class="hud-brand">
+      <span class="crimson-dot" aria-hidden="true"></span>
+      <span class="hud-title">Little Red Riding Hood</span>
+      <span class="hud-divider" aria-hidden="true">/</span>
+      <span id="hud-act" class="hud-act">Act I · The Crimson Cloak</span>
+    </div>
+
+    <div class="hud-controls">
+      <span id="hud-frame-readout" class="mono-stat hud-frame-stat" aria-hidden="true">Shot 01/44 · 0001</span>
+      <button type="button" id="open-shots-btn" class="btn-hud">44 Shots</button>
+      <button type="button" id="autoplay-btn" class="btn-hud" aria-label="Play story scroll automatically">Play</button>
+      <button type="button" id="cinema-mode-btn" class="btn-hud" title="Toggle captions and interface (H)">Hide UI</button>
+    </div>
+  </header>
+
+  <!-- Compact 4-Act / 44-Shot navigation rail -->
+  <nav class="beat-rail" id="beat-rail" aria-label="Story acts and 44 shots">
+    <div id="beat-rail-groups" class="beat-rail-groups"></div>
+  </nav>
+
+  <!-- Light-dismiss 44-Shot Storyboard Index Modal -->
+  <dialog id="shots-dialog" class="shots-dialog" closedby="any" aria-labelledby="shots-dialog-title">
+    <div class="shots-dialog-inner">
+      <header class="shots-dialog-header">
+        <div>
+          <p class="eyebrow">Director's Shot List</p>
+          <h2 id="shots-dialog-title">44-Shot Storyboard Index</h2>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="btn-hud">Close</button>
+        </form>
+      </header>
+      <div id="shots-grid" class="shots-grid"></div>
+    </div>
+  </dialog>
+
+  <!-- Main Apple-style sticky canvas stage + tall scroll timeline -->
+  <main id="experience">
+    <div id="scroll-track" class="scroll-track">
+      <div id="canvas-stage" class="canvas-stage">
+        <canvas id="story-canvas" width="1280" height="720" aria-label="Animated Little Red Riding Hood scene"></canvas>
+
+        <!-- Atmospheric vignette -->
+        <div class="stage-vignette" aria-hidden="true"></div>
+
+        <!-- Subtle Act Title Curtain -->
+        <div id="act-curtain" class="act-curtain" aria-hidden="true">
+          <span id="act-curtain-label" class="act-curtain-label">Act I · The Crimson Cloak</span>
+        </div>
+
+        <!-- Honest standby notice shown only when 0 extracted frames exist -->
+        <aside id="standby-banner" class="standby-banner" hidden>
+          <p class="eyebrow">Awaiting Extracted Frames</p>
+          <h2>Generating 44-Shot Director's Cut</h2>
+          <p>
+            Scroll through all 44 narrative beats below to preview shot grammar, lens choices, and mood lighting.
+            Once clips finish downloading into <code>method-2-framescrub/videos/</code>, extract frames with:
+          </p>
+          <pre><code>python3 scripts/extract_frames.py --fps 10</code></pre>
+        </aside>
+
+        <!-- Active floating cinema caption layer -->
+        <section id="story-captions" class="captions-layer" aria-live="polite" aria-atomic="true">
+          <article id="caption-card" class="caption-card align-left mood-twilight">
+            <header class="caption-header">
+              <span id="caption-roman" class="caption-roman">Shot I / XLIV</span>
+              <span id="caption-chapter" class="caption-act">Chapter I · The Crimson Hood</span>
+              <span id="caption-spec" class="caption-spec">ELS · 35mm</span>
+            </header>
+            <h2 id="caption-title" class="caption-title">Twilight at the Village Edge</h2>
+            <div id="caption-body" class="caption-body"></div>
+          </article>
+        </section>
+
+        <!-- Subtle bottom scroll hint -->
+        <div id="scroll-cue" class="scroll-cue" aria-hidden="true">
+          <span>Scroll to scrub 44-shot film</span>
+          <span class="scroll-cue-line"></span>
+        </div>
+      </div>
+
+      <!-- Scroll trigger markers spaced along the track -->
+      <div id="beat-triggers" class="beat-triggers" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <!-- Epilogue footer after Shot 44 -->
+  <footer class="story-footer" id="story-footer">
+    <div class="footer-inner">
+      <p class="eyebrow">Fin · Grimm Epilogue</p>
+      <h2>Keep to the sunlit path</h2>
+      <p class="footer-meta">Method 2 · 44-Shot Director's Cut · HTML5 Canvas WebP Frame Scrubbing + GSAP ScrollTrigger</p>
+      <button type="button" id="back-to-top-btn" class="btn-primary">Return to Village Edge</button>
+    </div>
+  </footer>
+</body>
+</html>
